@@ -36,3 +36,13 @@ The architecture of the project will be as shown below:
 1. We would be utilizing Github Actions tools to invoke a CI/CD pipeline
 2. This pipeline can be integrated with our application
 3. On a push to the main branch of the repository, we can have our codebase build a new series of documentation
+
+## Prototype
+
+Here are the few images on how the system will work:
+
+![](https://github.com/dbhatia00/documentation-generation/blob/main/documentation/prototype.png)
+
+![](https://github.com/dbhatia00/documentation-generation/blob/main/documentation/prototype2.png)
+
+![](https://github.com/dbhatia00/documentation-generation/blob/main/documentation/prototype3.png)
