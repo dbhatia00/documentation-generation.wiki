@@ -10,4 +10,5 @@ Documentation is difficult to write and keep up to date. The goal of this projec
 
 ## Current Architecture
 
+The architecture of the project will be as shown below:
 ![](https://github.com/dbhatia00/documentation-generation/blob/main/documentation/architecture.png)
