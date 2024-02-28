@@ -10,4 +10,4 @@ Documentation is difficult to write and keep up to date. The goal of this projec
 
 ## Current Architecture
 
-
+![](https://github.com/dbhatia00/documentation-generation/blob/main/documentation/architecture.png)
