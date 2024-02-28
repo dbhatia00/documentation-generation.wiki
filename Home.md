@@ -13,3 +13,26 @@ Documentation is difficult to write and keep up to date. The goal of this projec
 The architecture of the project will be as shown below:
 
 ![](https://github.com/dbhatia00/documentation-generation/blob/main/documentation/architecture.png)
+
+
+### Frontend
+1. The frontend for this project is implemented in React because of its simplicity
+2. The UI of the website will remain basic with an input field for the URL of the repository and a button to generate the confluence pages
+3. The root generated page will be displayed to the user after the completion of the process
+
+### Backend
+1. The backend framework most suitable for this project is Flask (Python) because interfacing with the RAG is simplest with python. It is also very lightweight when compared with its counterpart i.e, Django
+2. The backend would also be using the repositories API to fetch the repository and then publish data to the pages. 
+
+### Database
+1. The project would be making repeated access to the database and hence SQL was chosen ensuring structured approach to storing / cleaning data
+2. Cleaning the database will also be integrated with the frontend and backend systems described above
+
+### LLM Integration
+1. We will be using langchain and llama_index for this project as it perfectly fits our needs
+2. Utilizations of OpenAI's gpt-3.5 and gpt-4 is also necessary
+
+### Regenerating Docs
+1. We would be utilizing Github Actions tools to invoke a CI/CD pipeline
+2. This pipeline can be integrated with our application
+3. On a push to the main branch of the repository, we can have our codebase build a new series of documentation
